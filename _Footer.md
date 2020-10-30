@@ -1,1 +1,1 @@
-sWAF - <https://swaf-project.github.io>
+sWAF by @styx0x6 - <https://swaf-project.github.io>
