@@ -1,10 +1,10 @@
 [Home](Home)
 
-Getting Started
+[Getting Started](Getting-Started)
 
-System
+[System](System)
 
-Architecture
+[sWAF Architecture](sWAF-Architecture)
 
 Conf file
 * ModSecurity
