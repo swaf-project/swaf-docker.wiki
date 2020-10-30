@@ -1,1 +1,1 @@
-sWAF Project - <https://swaf-project.github.io>
+sWAF Project - [swaf-project.github.io](https://swaf-project.github.io)
