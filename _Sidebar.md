@@ -1,4 +1,4 @@
-[Home](wiki)
+[Home](Home)
 
 Getting Started
 
