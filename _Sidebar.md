@@ -2,11 +2,8 @@
 
 [Getting Started](Getting-Started)
 
-[System](System)
-
 [sWAF Architecture](sWAF-Architecture)
-
-Conf file
-* ModSecurity
-
-Container
+* [Configuration Files](Configuration-Files)
+* [Custom Web Pages](Custom-Web-Pages)
+* [Certificates](Certificates)
+* [Log Files](Log-Files)
