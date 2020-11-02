@@ -1,1 +1,2 @@
-Welcome to the sWAF wiki!
+# Welcome to the sWAF wiki!
+
