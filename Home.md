@@ -25,3 +25,28 @@ TODO Improved examples.
 ## Deploy & Configure
 
 Go directly to the [next page](Deploy-&-Configure) for all details.
+
+## Third-Parties
+
+This project uses third-party resources. Below are their associated licensing terms:
+
+* **Alpine Linux**
+
+    © Copyright 2020 Alpine Linux Development Team all rights reserved.  
+    <https://www.alpinelinux.org/>
+
+    with Alpine Linux installed packages referenced in [[Build Details](Build-Details)] page.
+
+* Compiled libraries and tools referenced in [[Build Details](Build-Details)] page.
+
+* The **sWAF Project** logo is a [photo](https://unsplash.com/photos/Yre4PGYWCNE) by [Sebastiaan Stam](https://unsplash.com/@sebastiaanstam) on [[Unsplash](https://unsplash.com/)] ([License](https://unsplash.com/license)).
+
+* **Shields.io** - Badges as a service [![CC0-1.0 license](http://i.creativecommons.org/p/zero/1.0/88x15.png)](https://raw.githubusercontent.com/badges/shields/master/LICENSE)
+
+    <http://shields.io/>  
+    <https://github.com/badges/shields/>
+
+* **Simple Icons** - Icons as a service [![CC0-1.0 license](http://i.creativecommons.org/p/zero/1.0/88x15.png)](https://raw.githubusercontent.com/simple-icons/simple-icons/master/LICENSE.md)
+
+    <https://simpleicons.org/>  
+    <https://github.com/simple-icons/simple-icons/>
