@@ -1,1 +1,1 @@
-The sWAF Project Team - [swaf-project.github.io](https://swaf-project.github.io)
+The sWAF Project Team - [WebSite](https://swaf-project.github.io) / [GitHub](https://github.com/swaf-project/swaf-docker) / [Wiki](https://github.com/swaf-project/swaf-docker/wiki)
