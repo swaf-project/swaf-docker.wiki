@@ -153,9 +153,9 @@ error_log /var/log/nginx/error.log info;
 * Defined in NGINX HTTP context configuration (`http.conf`) for default access logging:
 
 ```nginx
-log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
-                  '$status $body_bytes_sent "$http_referer" '
-                  '"$http_user_agent" "$http_x_forwarded_for"';
+log_format main '$remote_addr - $remote_user [$time_local] "$request" '
+                '$status $body_bytes_sent "$http_referer" '
+                '"$http_user_agent" "$http_x_forwarded_for"';
 
 access_log /var/log/nginx/access.log main;
 ```
@@ -163,7 +163,7 @@ access_log /var/log/nginx/access.log main;
 * To define in NGINX server context configuration (`http.srv.*.conf`) for each virtual server:
 
 ```nginx
-access_log /var/log/nginx/localhost.access.log main
+access_log /var/log/nginx/localhost.access.log main;
 ```
 
 #### ModSecurity Audit logs
