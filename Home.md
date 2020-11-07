@@ -1,4 +1,4 @@
-# Welcome to the sWAF Wiki!
+# Welcome to the sWAF Wiki
 
 **sWAF** is a **simple Web Application Firewall** [docker image](https://hub.docker.com/r/swafproject/swaf), pre-configured to be easily used within your web services architecture.
 
