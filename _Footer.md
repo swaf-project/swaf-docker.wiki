@@ -1,1 +1,1 @@
-sWAF Project - [swaf-project.github.io](https://swaf-project.github.io)
+The sWAF Project Team - [swaf-project.github.io](https://swaf-project.github.io)
