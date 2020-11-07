@@ -6,7 +6,7 @@ Change details are listed into [[CHANGELOG.md](https://github.com/swaf-project/s
 
 **Versions given below correspond to the last [release](https://github.com/swaf-project/swaf-docker/releases) of sWAF.**
 
-sWAF docker image is built on **[Alpine Linux](https://www.alpinelinux.org/)** [docker image](https://hub.docker.com/_/alpine/) version **3.12.0**.
+**sWAF** docker image is built on **[Alpine Linux](https://www.alpinelinux.org/)** [docker image](https://hub.docker.com/_/alpine/) version **3.12.0**.
 
 ### Alpine System Packages
 
