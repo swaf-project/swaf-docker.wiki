@@ -9,4 +9,5 @@
 
 [Build Details](Build-Details)
 
-* TODO
+* [Changelog](Build-Details#Changelog)
+* [Packages Versions](Build-Details#Packages-Versions)
