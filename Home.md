@@ -10,7 +10,7 @@ _This Wiki will be improved continuously. Feel free to open issues, submit pull 
 
 **sWAF** is a docker image acting as an infrastructure security asset ready to be deployed wherever into your network infrastructure:
 
-**[Client]** --`hxxp(s)://drive.cloud.me`--> **[sWAF > rProxy+Security]** --`hxxp://a.b.c.d:6666`--> **[webservice1]**
+**[Client]** --`hxxp(s)://drive.example.com`--> **[sWAF > rProxy+Security]** --`hxxp://a.b.c.d:6666`--> **[webservice1]**
 
 TODO Improved examples.
 
