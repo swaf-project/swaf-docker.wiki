@@ -22,17 +22,6 @@ TODO Improved examples.
   + **NAXSI**. (_Roadmap v0.2.0_)
 * **acme.sh** for **Let's Encrypt** and others free CA support. (_Roadmap v0.2.0_)
 
-# Table of Contents
+### Deploy & Configure
 
-[Home](Home)
-
-[Deploy & Configure](Deploy-&-Configure)
-
-* [Configuration Files](Deploy-&-Configure#Configuration-Files)
-* [Custom Web Pages](Deploy-&-Configure#Custom-Web-Pages)
-* [Certificates](Deploy-&-Configure#Certificates)
-* [Log Files](Deploy-&-Configure#Log-Files)
-
-[Build Details](Build-Details)
-
-* TODO
+Go directly to the [next page](Deploy-&-Configure) for all details.
