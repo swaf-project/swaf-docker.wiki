@@ -52,7 +52,7 @@ To get an attached terminal:
     1a2b3c4d5e6f        swafproject/swaf    "/usr/local/bin/star…"   8 seconds ago       Up 7 seconds                            sweet_jang
     ```
 
-2. Attach your terminal (according to your `doscker ps` output):
+2. Attach your terminal (according to your `docker ps` output):
 
     ```shell
     docker attach 1a2b3c4d5e6f
