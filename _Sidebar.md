@@ -2,7 +2,7 @@
 
 [Deploy & Configure](Deploy-&-Configure)
 
-* [Configuration Files](Configuration-Files)
-* [Custom Web Pages](Custom-Web-Pages)
-* [Certificates](Certificates)
-* [Log Files](Log-Files)
+* [Configuration Files](Deploy-&-Configure#Configuration-Files)
+* [Custom Web Pages](Deploy-&-Configure#Custom-Web-Pages)
+* [Certificates](Deploy-&-Configure#Certificates)
+* [Log Files](Deploy-&-Configure#Log-Files)
