@@ -2,10 +2,10 @@
 
 [Deploy & Configure](Deploy-&-Configure)
 
-* [Configuration Files](Deploy-&-Configure#Configuration-Files)
-* [Custom Web Pages](Deploy-&-Configure#Custom-Web-Pages)
-* [Certificates](Deploy-&-Configure#Certificates)
-* [Log Files](Deploy-&-Configure#Log-Files)
+* [Get](Deploy-&-Configure#Get)
+* [Run](Deploy-&-Configure#Run)
+* [Configure](Deploy-&-Configure#Configure)
+* [Control](Deploy-&-Configure#Control)
 
 [Build Details](Build-Details)
 
