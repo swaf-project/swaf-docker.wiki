@@ -11,4 +11,4 @@
 
 * [Changelog](Build-Details#Changelog)
 * [Packages Versions](Build-Details#Packages-Versions)
-* [Build-Details](Build-Details#Build-Your-Own-Image)
+* [Build Your Own Image](Build-Details#Build-Your-Own-Image)
