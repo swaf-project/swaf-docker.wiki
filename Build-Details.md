@@ -29,3 +29,17 @@ TODO Report.
 #### Compilation Resources
 
 * <https://github.com/SpiderLabs/ModSecurity/wiki/Compilation-recipes-for-v3.x>
+
+## Build Your Own Image
+
+1. Get the last version of the code:
+
+    ```shell
+    git clone -b master --depth=1 https://github.com/swaf-project/swaf-docker
+    ```
+
+2. (Modify then) Build your own docker image:
+
+    ```shell
+    docker build -t <MYSWAF> .
+    ```
