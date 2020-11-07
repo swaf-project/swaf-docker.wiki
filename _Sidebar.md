@@ -1,8 +1,6 @@
 [Home](Home)
 
-[Getting Started](Getting-Started)
-
-[sWAF Architecture](sWAF-Architecture)
+[Deploy & Configure](Deploy-&-Configure)
 
 * [Configuration Files](Configuration-Files)
 * [Custom Web Pages](Custom-Web-Pages)
