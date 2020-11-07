@@ -64,7 +64,7 @@ To get an attached terminal:
     docker attach sweet_jang
     ```
 
-**_Improved explaination to come_** but you can search for 'docker attach'. In this case, avoid to quit with `/ # exit` because it will stop the container :) Just close or kill your terminal. Useful tips to detach terminal from a docker container [[here](https://stackoverflow.com/questions/19688314/how-do-you-attach-and-detach-from-dockers-process)].
+**_Improved explaination to come_** but you can search for '_docker attach_'. In this case, avoid to quit with `/ # exit` because it will stop the container :) Just close or kill your terminal. Useful tips to detach terminal from a docker container [[here](https://stackoverflow.com/questions/19688314/how-do-you-attach-and-detach-from-dockers-process)].
 
 If a volume is mounted on `/etc/nginx/`, you have access to the full NGINX configuration tree and so able to customize your deployment.
 
