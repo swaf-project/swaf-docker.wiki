@@ -11,7 +11,7 @@
 2. Start a sWAF container:
 
     ```shell
-    docker run -d [-it] \
+    docker run -d \
         --name swaf \
         --restart always \
         --net host \
@@ -41,6 +41,28 @@
 ## Configure
 
 All the configuration can be done directly within the container through an attached terminal.
+
+To get an attached terminal:
+
+1. Check the container name (if not set) or ID:
+
+    ```shell
+    $ docker ps
+    CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS               NAMES
+    1a2b3c4d5e6f        swafproject/swaf    "/usr/local/bin/star…"   8 seconds ago       Up 7 seconds                            sweet_jang
+    ```
+
+2. Attach your terminal (according to your `doscker ps` output):
+
+    ```shell
+    docker attach 1a2b3c4d5e6f
+    ```
+
+    OR
+
+    ```shell
+    docker attach sweet_jang
+    ```
 
 **_Improved explaination to come_** but you can search for 'docker attach'. In this case, avoid to quit with `/ # exit` because it will stop the container :) Just close or kill your terminal. Useful tips to detach terminal from a docker container [[here](https://stackoverflow.com/questions/19688314/how-do-you-attach-and-detach-from-dockers-process)].
 
