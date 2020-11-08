@@ -74,7 +74,7 @@ You can search for '_docker attach_' for further details. In this case, avoid to
 
 |Valuable folders|Description|Mounting Purpose|
 |--|--|--|
-|**/etc/nginx**|Whole NGINX configuration including ModSecurit and NAXSI.|Configuration modification out of the container and/or backup.|
+|**/etc/nginx**|Whole NGINX configuration including ModSecurity and NAXSI.|Configuration modification out of the container and/or backup.|
 |**/var/log**|Access and error logs from NGINX. Audit logs from ModSecurity and NAXSI.|Log exploitation and/or log export.|
 
 ### Configuration Files
