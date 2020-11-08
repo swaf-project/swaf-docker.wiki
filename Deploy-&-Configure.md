@@ -70,12 +70,12 @@ You can search for '_docker attach_' for further details. In this case, avoid to
 
 ### Backup Notification
 
-**DO NOT FORGET TO BACKUP your NGINX (including ModSecurity and NAXSI) configuration from mounted volume** as there is not yet any backup automation. This is not mandatory but strongly recommended in any case of container deletion.
+**DO NOT FORGET TO BACKUP your NGINX (including ModSecurity and NAXSI) configuration from mounted volume** as there isn't yet any backup automation (which means that there will be :)). This is not mandatory but strongly recommended in any case of container deletion.
 
 |Valuable folders|Description|Mounting Purpose|
 |--|--|--|
-|/etc/nginx|Whole NGINX configuration including ModSecurit and NAXSI.|Configuration modification out of the container and/or backup.|
-|/var/log|Access and error logs from NGINX. Audit logs from ModSecurity and NAXSI.|Log exploitation and/or log export.|
+|**/etc/nginx**|Whole NGINX configuration including ModSecurit and NAXSI.|Configuration modification out of the container and/or backup.|
+|**/var/log**|Access and error logs from NGINX. Audit logs from ModSecurity and NAXSI.|Log exploitation and/or log export.|
 
 ### Configuration Files
 
