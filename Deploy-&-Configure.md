@@ -58,7 +58,7 @@ To get an attached terminal:
     docker attach 1a2b3c4d5e6f
     ```
 
-    OR
+    _or_
 
     ```shell
     docker attach sweet_jang
@@ -68,7 +68,7 @@ To get an attached terminal:
 
 If a volume is mounted on `/etc/nginx/`, you have access to the full NGINX configuration tree and so able to customize your deployment.
 
-**Do not forget to backup your NGINX (including ModSecurity and NAXSI) configuration from mounted volume** as there is not yet any backup automation. That's not mandatory but strongly recommanded in case of container deletion.
+**DO NOT FORGET TO BACKUP your NGINX (including ModSecurity and NAXSI) configuration from mounted volume** as there is not yet any backup automation. That's not mandatory but strongly recommanded in case of container deletion.
 
 You can also use installed file editors like _vi_, _ed_, and also _nano_ within the container to edit the configuration.
 
