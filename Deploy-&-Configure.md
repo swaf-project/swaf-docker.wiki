@@ -40,7 +40,9 @@
 
 ## Configure
 
-sWAF is only a packaged NGINX, and so, all the NGINX configuration can be done directly within the container through an attached terminal.
+sWAF is basically a containerized NGINX service, and so, all the NGINX configuration can be set up and modified directly within the container through an attached terminal and using the installed file editors like _vi_, _ed_, and _nano_ within the container. If a volume is mounted on `/etc/nginx/`, you have also access to the full NGINX configuration tree and are, in this case, able to customize your deployment.
+
+### Attach Container
 
 To get an attached terminal on a launched container:
 
@@ -66,11 +68,14 @@ To get an attached terminal on a launched container:
 
 You can search for '_docker attach_' for further details. In this case, avoid to quit with `/ # exit` because it will stop the container :) Just close or kill your terminal. Useful tips to detach terminal from a docker container [[here](https://stackoverflow.com/questions/19688314/how-do-you-attach-and-detach-from-dockers-process)].
 
-If a volume is mounted on `/etc/nginx/`, you have access to the full NGINX configuration tree and so able to customize your deployment.
+### Backup Notification
 
-**DO NOT FORGET TO BACKUP your NGINX (including ModSecurity and NAXSI) configuration from mounted volume** as there is not yet any backup automation. That's not mandatory but strongly recommanded in case of container deletion.
+**DO NOT FORGET TO BACKUP your NGINX (including ModSecurity and NAXSI) configuration from mounted volume** as there is not yet any backup automation. This is not mandatory but strongly recommended in any case of container deletion.
 
-You can also use installed file editors like _vi_, _ed_, and also _nano_ within the container to edit the configuration.
+|Valuable folders|Description|Mounting Purpose|
+|--|--|--|
+|/etc/nginx|Whole NGINX configuration including ModSecurit and NAXSI.|Configuration modification out of the container and/or backup.|
+|/var/log|Access and error logs from NGINX. Audit logs from ModSecurity and NAXSI.|Log exploitation and/or log export.|
 
 ### Configuration Files
 
